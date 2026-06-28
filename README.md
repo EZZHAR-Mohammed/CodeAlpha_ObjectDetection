@@ -52,7 +52,7 @@ CodeAlpha_ObjectDetection/
 ### 1. Clone / download the project
 
 ```bash
-git clone https://github.com/your-username/CodeAlpha_ObjectDetection.git
+
 cd CodeAlpha_ObjectDetection
 ```
 
@@ -153,6 +153,6 @@ Every annotated frame is written to `outputs/output.mp4` via `cv2.VideoWriter`.
 
 ## Author
 
-**Your Name**  
+**MOHAMMED EZZHAR**  
 CodeAlpha Internship — Task 4  
-[LinkedIn](https://linkedin.com) | [GitHub](https://github.com)
+
